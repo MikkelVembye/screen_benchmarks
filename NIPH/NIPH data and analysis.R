@@ -1559,7 +1559,7 @@ vline_dat <-
 
 
 # Recalculate order variable via metafor
-png("NIPH/NIPH res figure.png", height = 4, width = 7.5, unit = "in", res = 600)
+png("NIPH/NIPH res figure.png", height = 3.5, width = 12, unit = "in", res = 600)
   dat_prop |> 
   mutate(role = "Researcher") |> 
   mutate(
